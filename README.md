@@ -1,4 +1,20 @@
-# GitHub Repository Bootstrap
+# FinancialReconcileMesh
+
+FinancialReconcileMesh is a provisional product concept for reusable financial-data normalization and reconciliation. It explores consistent interpretation and explainable matching of transactions, invoices, payments, settlements, fees, and receivables across relevant financial systems. The current identity is not legally cleared.
+
+## Product documentation
+
+- [Product overview](docs/product-overview.md)
+- [Product scope](docs/product-scope.md)
+- [Competitive landscape](docs/competitive-landscape.md)
+- [Naming and brand](docs/naming-and-brand.md)
+- [Discovery and validation](docs/discovery-and-validation.md)
+- [Product documentation index](docs/README.md)
+
+The concept is not an authoritative ledger, bank, payment processor, or accounting authority. It does not initiate transfers, settle funds, or post accounting entries. No architecture, technology, storage, connector, model/provider, deployment, distribution, or release decision is made.
+
+## Repository template and engineering foundation
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
